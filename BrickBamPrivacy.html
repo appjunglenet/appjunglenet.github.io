@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Bam! Privacy Policy</title>
+<meta name="description" content="How the Brick Bam! Android game handles your information: game progress, silver coins and advertising, plus possible future features.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f6f8fb;
+    --surface-2: #eef2f7;
+    --text: #1f2328;
+    --muted: #5b6470;
+    --line: #dde3ea;
+    --accent: #2c5fa8;
+    --accent-soft: #e6f1fc;
+    --amber: #a35a00;
+    --amber-soft: #fff4e5;
+    --link: #0b57d0;
+    --radius: 14px;
+    --max: 1120px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101418;
+      --surface: #171c21;
+      --surface-2: #1d242b;
+      --text: #e6e9ec;
+      --muted: #a2abb5;
+      --line: #2b333c;
+      --accent: #9adcfa;
+      --accent-soft: #15263a;
+      --amber: #ffbd79;
+      --amber-soft: #2e2416;
+      --link: #8ab4f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  code { font: 0.92em ui-monospace, SFMono-Regular, Consolas, monospace; background: var(--surface-2); padding: 1px 5px; border-radius: 5px; }
+
+  /* Header */
+  .masthead { border-bottom: 1px solid var(--line); background: var(--surface); }
+  .masthead .inner { max-width: var(--max); margin: 0 auto; padding: 18px 20px; display: flex; align-items: center; gap: 14px; }
+  .logo { width: 40px; height: 40px; flex: none; }
+  .brand { font-weight: 650; font-size: 18px; letter-spacing: -0.01em; }
+  .brand small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
+
+  .hero { max-width: var(--max); margin: 0 auto; padding: 44px 20px 12px; }
+  .hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.02em; font-weight: 650; }
+  .meta { color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .lede { font-size: 18px; max-width: 760px; margin: 18px 0 0; }
+
+  /* Layout */
+  .layout { max-width: var(--max); margin: 0 auto; padding: 8px 20px 64px; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px; }
+  nav.toc { position: sticky; top: 20px; align-self: start; font-size: 14px; padding-top: 28px; }
+  nav.toc h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+  nav.toc a { display: block; padding: 5px 0 5px 14px; margin-left: -2px; border-left: 2px solid transparent; color: var(--muted); text-decoration: none; }
+  nav.toc a:hover { color: var(--text); border-left-color: var(--accent); }
+  main { min-width: 0; }
+
+  section { padding-top: 28px; scroll-margin-top: 12px; }
+  section + section { border-top: 1px solid var(--line); margin-top: 28px; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 0 0 12px; letter-spacing: -0.01em; font-weight: 640; }
+  h3 { font-size: 17px; margin: 24px 0 6px; font-weight: 640; }
+  p, li { max-width: 760px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+
+  /* At a glance */
+  .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 14px; margin-top: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 15px; display: flex; gap: 8px; align-items: baseline; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); flex: none; position: relative; top: -1px; }
+  .dot.amber { background: var(--amber); }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--line); border-radius: var(--radius); }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 620px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--line); }
+  th { background: var(--surface); font-weight: 600; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  tr:last-child td { border-bottom: none; }
+  td:first-child { font-weight: 560; }
+
+  .callout { border-radius: var(--radius); padding: 14px 18px; margin: 16px 0; max-width: 760px; border: 1px solid var(--line); background: var(--accent-soft); }
+  .callout.amber { background: var(--amber-soft); }
+  .callout strong { display: block; margin-bottom: 2px; }
+
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 14px 0; }
+  .links a { display: block; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--surface); }
+  .links a span { display: block; color: var(--muted); font-size: 13px; }
+
+  footer { border-top: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 14px; }
+  footer .inner { max-width: var(--max); margin: 0 auto; padding: 22px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+
+  @media (max-width: 880px) {
+    .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    nav.toc { position: static; padding-top: 18px; }
+    nav.toc ol { columns: 2; column-gap: 18px; }
+  }
+  @media (max-width: 520px) {
+    nav.toc ol { columns: 1; }
+    .hero { padding-top: 30px; }
+  }
+  @media print {
+    nav.toc, .masthead { display: none; }
+    .layout { display: block; }
+    a { color: inherit; }
+    section { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="inner">
+    <svg class="logo" viewBox="0 0 108 108" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#9ADCFA"/>
+          <stop offset="0.55" stop-color="#4FA3E0"/>
+          <stop offset="1" stop-color="#2C5FA8"/>
+        </linearGradient>
+      </defs>
+      <rect width="108" height="108" rx="26" fill="url(#sky)"/>
+      <rect x="16" y="50" width="24" height="24" rx="5" fill="#4FD8C8"/>
+      <circle cx="28" cy="62" r="7" fill="#FFFFFF" fill-opacity="0.85"/>
+      <rect x="42" y="50" width="24" height="24" rx="5" fill="#FFB547"/>
+      <path d="M54,55 L61,68 L47,68 Z" fill="#FFFFFF" fill-opacity="0.85"/>
+      <rect x="68" y="50" width="24" height="24" rx="5" fill="#B79CF2"/>
+      <path d="M80,55 L87,62 L80,69 L73,62 Z" fill="#FFFFFF" fill-opacity="0.85"/>
+      <rect x="29" y="76" width="24" height="18" rx="5" fill="#E8A766"/>
+      <rect x="55" y="76" width="24" height="18" rx="5" fill="#4FD8C8"/>
+      <circle cx="54" cy="34" r="12" fill="#E8A766"/>
+      <circle cx="49.5" cy="33" r="2.2" fill="#2A1E1A"/>
+      <circle cx="58.5" cy="33" r="2.2" fill="#2A1E1A"/>
+    </svg>
+    <div class="brand">Brick Bam!<small>Privacy Policy</small></div>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Brick Bam! Privacy Policy</h1>
+  <div class="meta">
+    <span>Effective December 8, 2026</span>
+    <span>Applies to the Brick Bam! game for Android</span>
+  </div>
+  <p class="lede">
+    Brick Bam! is a block puzzle game with a Classic mode and a Story mode. This policy explains
+    what information the game handles, where that information goes, the third-party services
+    involved, and the choices you have. In short: the game has no accounts and never asks for
+    your name or email. Your scores, progress and silver coins are stored on your device, and the
+    only outside service the game itself uses is Google's advertising.
+  </p>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#glance">At a glance</a></li>
+      <li><a href="#information">Information the app handles</a></li>
+      <li><a href="#use">How information is used</a></li>
+      <li><a href="#services">Services the app connects to</a></li>
+      <li><a href="#ads">Advertising (Google AdMob)</a></li>
+      <li><a href="#permissions">Device permissions</a></li>
+      <li><a href="#storage">Storage, backup and retention</a></li>
+      <li><a href="#future">Possible future features</a></li>
+      <li><a href="#google-data">Google user data</a></li>
+      <li><a href="#choices">Your choices and controls</a></li>
+      <li><a href="#limits">Limits of this policy</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section id="glance">
+      <h2>At a glance</h2>
+      <div class="glance">
+        <div class="card"><h3><span class="dot"></span>No accounts</h3><p>There is no sign-up or log-in. The game never asks for your name, email, contacts, photos or location.</p></div>
+        <div class="card"><h3><span class="dot"></span>Stored on your device</h3><p>Scores, Story progress, silver coins, themes and settings are kept on the device. We don't run servers that receive them.</p></div>
+        <div class="card"><h3><span class="dot"></span>Never sold</h3><p>We don't sell your information, and we don't add analytics or crash-reporting tools to the game.</p></div>
+        <div class="card"><h3><span class="dot amber"></span>Ads by Google</h3><p>The game shows banner ads and optional rewarded ads from Google AdMob, which collects device and usage data under Google's own policies.</p></div>
+      </div>
+    </section>
+
+    <section id="information">
+      <h2>Information the app handles</h2>
+      <p>The game only handles the information needed for the features you use. Each kind is described below.</p>
+
+      <h3>Game progress</h3>
+      <ul>
+        <li><strong>Scores and records.</strong> Your best score for each mode and board size, the game in progress so it can be continued, the last move so it can be undone, and a short history of recent scores used for end-of-game celebrations.</li>
+        <li><strong>Story progress.</strong> Which chapters you have finished, treasures found, the chapter attempt in progress, and which tips you have already seen.</li>
+        <li><strong>Silver coins and themes.</strong> Your silver coin balance (coins are earned by playing and by watching optional rewarded ads) and the themes you have unlocked with them.</li>
+        <li><strong>Settings.</strong> Choices such as music, sound effects, vibration, reduced motion, celebration and theme settings.</li>
+      </ul>
+      <p>All of this is stored only on your device (see <a href="#storage">Storage</a>). None of it identifies you, and none of it is sent to us.</p>
+
+      <h3>What the game does not collect</h3>
+      <p>
+        The game does not ask for or read your name, email address, phone number, contacts, photos,
+        files, camera, microphone, precise location or Google account details. The game does not
+        currently sell anything and does not handle payments.
+      </p>
+    </section>
+
+    <section id="use">
+      <h2>How information is used</h2>
+      <p>Information is used only to provide the game's features on your device:</p>
+      <ul>
+        <li>to save your game so you can continue it, undo your last move and keep your best scores;</li>
+        <li>to track Story progress and show the right chapter, tips and rewards;</li>
+        <li>to keep your silver coin balance and the themes you have unlocked;</li>
+        <li>to show ads, including optional rewarded ads you choose to watch for silver coins.</li>
+      </ul>
+      <p>
+        We do not use your game information for profiling, and no person at our end sees it. The
+        game does not include analytics or crash-reporting SDKs of its own.
+      </p>
+    </section>
+
+    <section id="services">
+      <h2>Services the app connects to</h2>
+      <p>
+        The game connects directly from your device to the services below. Each of them receives
+        the request, including your device's IP address as with any internet connection, and
+        handles it under its own terms and privacy policy. The game itself works without an
+        internet connection; only ads need one.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Service</th><th>When</th><th>What it receives</th><th>Its policy</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Google AdMob (Google Mobile Ads SDK)</td>
+              <td>While the game shows a banner ad, and when you choose to watch a rewarded ad</td>
+              <td>Device and usage information for ad delivery, measurement and fraud prevention; see <a href="#ads">Advertising</a></td>
+              <td><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps</a></td>
+            </tr>
+            <tr>
+              <td>Google User Messaging Platform</td>
+              <td>When the game starts, and when you open Privacy options</td>
+              <td>Information needed to decide whether a consent message is required where you are, and your consent choices</td>
+              <td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>Android Backup (Google)</td>
+              <td>If backup is turned on for your device</td>
+              <td>A copy of the game's saved data, stored in your Google account by Android; see <a href="#storage">Storage</a></td>
+              <td><a href="https://support.google.com/android/answer/2819582">Back up or restore data on your Android device</a></td>
+            </tr>
+            <tr>
+              <td>Google Play</td>
+              <td>When you install or update the game</td>
+              <td>Install and, if you allow it in Android, crash and diagnostic data</td>
+              <td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ads">
+      <h2>Advertising (Google AdMob)</h2>
+      <p>
+        Brick Bam! is free to play and shows a banner ad from Google AdMob at the bottom of the home
+        and play screens. You can also choose to watch a rewarded video ad to earn silver coins; a
+        rewarded ad only plays after you tap a <em>Watch ad</em> button. To deliver and measure ads
+        and prevent fraud, the Google Mobile Ads SDK may collect information such as your device's
+        advertising ID, IP address, approximate location derived from the IP address, device and
+        app information, and how ads are viewed and tapped. Google may use this information to
+        personalize ads, where you allow it.
+      </p>
+      <div class="callout">
+        <strong>What ads never receive from the game</strong>
+        The game does not pass your scores, Story progress or silver coin balance to the ad
+        service.
+      </div>
+      <p>
+        Where required by law, for example in the European Economic Area, the United Kingdom and
+        Switzerland, the game uses Google's User Messaging Platform to ask for your consent before
+        ads are shown or personalized. Where this applies, you can change your choice at any time
+        in the game's <em>Settings &gt; Privacy options</em>. If you do not give consent, the game
+        still works; the ad space stays empty and rewarded ads are not offered. Google processes
+        this information under its own policies:
+      </p>
+      <div class="links">
+        <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services<span>policies.google.com</span></a>
+        <a href="https://policies.google.com/technologies/ads">How Google uses information in advertising<span>policies.google.com</span></a>
+        <a href="https://support.google.com/admob/answer/6128543">AdMob and user privacy<span>support.google.com</span></a>
+        <a href="https://myadcenter.google.com/">Manage ad personalization in My Ad Center<span>myadcenter.google.com</span></a>
+      </div>
+      <p>
+        You can reset or delete your device's advertising ID, or opt out of ad personalization, in
+        your Android settings under <em>Privacy &gt; Ads</em> (the exact path varies by device).
+      </p>
+    </section>
+
+    <section id="permissions">
+      <h2>Device permissions</h2>
+      <p>The game asks for no permissions that show a prompt. It uses only these standard permissions, granted when it is installed:</p>
+      <ul>
+        <li><strong>Internet and network state</strong>, to load ads.</li>
+        <li><strong>Advertising ID</strong>, used by the Google Mobile Ads SDK as described in <a href="#ads">Advertising</a>.</li>
+        <li><strong>Google Play Billing</strong>, declared in preparation for possible future in-app purchases (see <a href="#future">Possible future features</a>). The current version does not sell anything.</li>
+      </ul>
+    </section>
+
+    <section id="storage">
+      <h2>Storage, backup and retention</h2>
+      <ul>
+        <li>Game progress, silver coins, unlocked themes and settings are stored in the game's private storage on your device, which other apps cannot read.</li>
+        <li>If Android backup is turned on, Android may include this game data in your device backup in your Google account, so it can be restored when you reinstall the game or set up a new device. This backup is made and stored by Android and Google, not by us. You can turn backup off in your Android settings.</li>
+        <li>Connections made by the Google services in the game use encryption (HTTPS or TLS).</li>
+        <li>Your game data stays on the device until you clear the app's storage or uninstall the game. Uninstalling deletes everything the game stored on the device, including your silver coins, unless it is later restored from an Android backup.</li>
+      </ul>
+      <p>
+        No method of storage or transmission is completely secure. Anyone who can use your
+        unlocked device can play the game and spend the silver coins on it.
+      </p>
+    </section>
+
+    <section id="future">
+      <h2>Possible future features</h2>
+      <div class="callout amber">
+        <strong>Not available in the current version</strong>
+        The features below are being considered for a future version. They may change, be
+        delayed, or never be released. If we add one, we will update this policy to describe
+        exactly what it handles before or when the update is released.
+      </div>
+
+      <h3>In-app purchases of silver coins</h3>
+      <p>
+        We may add a Store where you can buy packs of silver coins through Google Play. If we do,
+        payments would be handled entirely by Google Play, and the game would not see your payment
+        card or bank details. The game would receive from Google Play only what it needs to add the
+        coins, such as which pack was bought, the purchase status and Google's purchase token, and
+        would keep a record of purchases already credited on your device.
+      </p>
+
+      <h3>Google Play Games sign-in and saved games</h3>
+      <p>
+        We may add optional sign-in with Google Play Games, so your progress could be saved to your
+        Play Games account and restored on another device or after reinstalling. If we do, signing
+        in would be optional; the game would receive your Play Games player ID and the Play Games
+        profile you chose (gamer name and avatar), not your email address; and the saved progress
+        would be stored by Google in your Play Games account, not on our servers, where you could
+        delete it in the Google Play Games settings.
+      </p>
+    </section>
+
+    <section id="google-data">
+      <h2>Google user data</h2>
+      <p>
+        The current version of the game does not use Google sign-in or request access to any
+        Google account data. If a future version adds Google Play Games sign-in, it would not
+        request access to Gmail, Google Drive files, contacts, calendar or other Google data, and
+        you would be able to remove the game's access at any time in your
+        <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
+      </p>
+      <div class="callout">
+        <strong>Limited Use</strong>
+        Brick Bam!'s use and transfer to any other app of information received from Google APIs
+        will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </div>
+      <p>
+        Google user data would not be transferred to third parties, used for advertising, or read
+        by people, except where you ask us for help and give permission, where needed for
+        security, or where the law requires it.
+      </p>
+    </section>
+
+    <section id="choices">
+      <h2>Your choices and controls</h2>
+      <ul>
+        <li><strong>Ad consent.</strong> Where it applies, change your consent in <em>Settings &gt; Privacy options</em> in the game.</li>
+        <li><strong>Ad personalization.</strong> Manage your advertising ID and ad personalization as described in <a href="#ads">Advertising</a>.</li>
+        <li><strong>Rewarded ads.</strong> These are always optional. They play only when you tap <em>Watch ad</em>.</li>
+        <li><strong>Backup.</strong> Turn Android backup on or off in your device settings.</li>
+        <li><strong>Delete everything.</strong> Clear the game's storage in Android Settings &gt; Apps &gt; Brick Bam! &gt; Storage, or uninstall the game.</li>
+      </ul>
+    </section>
+
+    <section id="limits">
+      <h2>Limits of this policy</h2>
+      <p>
+        This policy describes how the Brick Bam! game itself handles information. Some parts of
+        the experience are provided by others, and we want to be clear about where our knowledge
+        and control stop:
+      </p>
+      <ul>
+        <li><strong>Google services.</strong> Google AdMob, the User Messaging Platform, Google Play and Android Backup are operated by Google. We describe what the game sends them, based on how the game is built and on Google's published documentation, but we do not control and cannot fully verify how they collect, use, retain or share information. Google's own privacy policies apply.</li>
+        <li><strong>The advertising SDK.</strong> The Google Mobile Ads SDK runs inside the game. The information it collects is determined by Google and may change with SDK updates. Google's documentation linked above is the authoritative description.</li>
+        <li><strong>Advertisers.</strong> If you tap an ad, you leave the game, and the advertiser's site or app handles your information under its own policy.</li>
+        <li><strong>Android and Google Play.</strong> Your device's operating system, Google Play services and Google Play may collect information, such as crash reports and diagnostics if you allow them, under their own terms. If you share diagnostics, Google may make aggregated crash reports available to us; these describe app errors and do not identify you to us.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>Children</h2>
+      <p>
+        Brick Bam! is not directed at children under 13, and we do not knowingly collect personal
+        information from children. The game does not ask anyone for personal information.
+      </p>
+    </section>
+
+    <section id="rights">
+      <h2>Your rights</h2>
+      <p>
+        Depending on where you live, you may have rights to access, correct, delete or restrict
+        the use of your personal information, or to object to certain processing. Because the game
+        keeps its data on your device rather than on our servers, and we do not hold an account for
+        you, you can exercise most of these rights directly by clearing the game's storage or
+        uninstalling it. For information held by Google, including ads and backups, please use
+        <a href="https://myaccount.google.com/">your Google Account</a> and Google's privacy tools.
+        For anything else, contact us using the details below.
+      </p>
+      <p>We do not sell personal information.</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>
+        We may update this policy as the game changes. When we do, we will update the effective
+        date at the top of this page and, for significant changes, give notice in the game or on
+        its Google Play listing.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact us</h2>
+      <p>
+        Questions or requests about this policy or your information:<br>
+        <strong>Support</strong> &middot; <a href="mailto:support@app-jungle.net">support@app-jungle.net</a> &middot; <a href="https://app-jungle.net">app-jungle.net</a>
+      </p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="inner">
+    <span>Brick Bam! Privacy Policy &middot; Effective December 8, 2026</span>
+    <span><a href="https://app-jungle.net">app-jungle.net</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
