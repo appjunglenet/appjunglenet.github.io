@@ -1,7 +1,568 @@
-Recordings are stored on your device. We do not send any recordings off the device.
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legendary EVP Recorder Privacy Policy - Appjungle.net LLC</title>
+<meta name="description" content="Privacy policy of Appjungle.net LLC for the Legendary EVP Recorder app for Android: how it handles your information: recordings, sensor readings, notes, on-device transcription, advertising, app events and Pro pass purchases.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f6f8fb;
+    --surface-2: #eef2f7;
+    --text: #1f2328;
+    --muted: #5b6470;
+    --line: #dde3ea;
+    --accent: #2c5fa8;
+    --accent-soft: #e6f1fc;
+    --amber: #a35a00;
+    --amber-soft: #fff4e5;
+    --link: #0b57d0;
+    --radius: 14px;
+    --max: 1120px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101418;
+      --surface: #171c21;
+      --surface-2: #1d242b;
+      --text: #e6e9ec;
+      --muted: #a2abb5;
+      --line: #2b333c;
+      --accent: #9adcfa;
+      --accent-soft: #15263a;
+      --amber: #ffbd79;
+      --amber-soft: #2e2416;
+      --link: #8ab4f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  code { font: 0.92em ui-monospace, SFMono-Regular, Consolas, monospace; background: var(--surface-2); padding: 1px 5px; border-radius: 5px; }
 
-Ads are delivered to the app  via various ad networks: Level Play, Admob, Inmobi, etc. How they use their ad data is anyone's guess :)
+  /* Header */
+  .masthead { border-bottom: 1px solid var(--line); background: var(--surface); }
+  .masthead .inner { max-width: var(--max); margin: 0 auto; padding: 18px 20px; display: flex; align-items: center; gap: 14px; }
+  .logo { width: 40px; height: 40px; flex: none; }
+  .brand { font-weight: 650; font-size: 18px; letter-spacing: -0.01em; }
+  .brand small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
 
-The app is built on the android OS and they may have their own privacy policies that affect the app.
+  .hero { max-width: var(--max); margin: 0 auto; padding: 44px 20px 12px; }
+  .hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.02em; font-weight: 650; }
+  .meta { color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .lede { font-size: 18px; max-width: 760px; margin: 18px 0 0; }
 
-The app has no login.
+  /* Layout */
+  .layout { max-width: var(--max); margin: 0 auto; padding: 8px 20px 64px; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px; }
+  nav.toc { position: sticky; top: 20px; align-self: start; font-size: 14px; padding-top: 28px; }
+  nav.toc h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+  nav.toc a { display: block; padding: 5px 0 5px 14px; margin-left: -2px; border-left: 2px solid transparent; color: var(--muted); text-decoration: none; }
+  nav.toc a:hover { color: var(--text); border-left-color: var(--accent); }
+  main { min-width: 0; }
+
+  section { padding-top: 28px; scroll-margin-top: 12px; }
+  section + section { border-top: 1px solid var(--line); margin-top: 28px; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 0 0 12px; letter-spacing: -0.01em; font-weight: 640; }
+  h3 { font-size: 17px; margin: 24px 0 6px; font-weight: 640; }
+  p, li { max-width: 760px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+
+  /* At a glance */
+  .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 14px; margin-top: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 15px; display: flex; gap: 8px; align-items: baseline; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); flex: none; position: relative; top: -1px; }
+  .dot.amber { background: var(--amber); }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--line); border-radius: var(--radius); }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 620px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--line); }
+  th { background: var(--surface); font-weight: 600; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  tr:last-child td { border-bottom: none; }
+  td:first-child { font-weight: 560; }
+
+  .callout { border-radius: var(--radius); padding: 14px 18px; margin: 16px 0; max-width: 760px; border: 1px solid var(--line); background: var(--accent-soft); }
+  .callout.amber { background: var(--amber-soft); }
+  .callout strong { display: block; margin-bottom: 2px; }
+
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 14px 0; }
+  .links a { display: block; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--surface); }
+  .links a span { display: block; color: var(--muted); font-size: 13px; }
+
+  footer { border-top: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 14px; }
+  footer .inner { max-width: var(--max); margin: 0 auto; padding: 22px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+
+  @media (max-width: 880px) {
+    .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    nav.toc { position: static; padding-top: 18px; }
+    nav.toc ol { columns: 2; column-gap: 18px; }
+  }
+  @media (max-width: 520px) {
+    nav.toc ol { columns: 1; }
+    .hero { padding-top: 30px; }
+  }
+  @media print {
+    nav.toc, .masthead { display: none; }
+    .layout { display: block; }
+    a { color: inherit; }
+    section { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="inner">
+    <svg class="logo" viewBox="0 0 108 108" aria-hidden="true">
+      <rect width="108" height="108" rx="26" fill="#1E1E1E"/>
+      <g stroke="#66FF66" stroke-width="7" stroke-linecap="round">
+        <path d="M18,48 V60"/><path d="M30,38 V70"/><path d="M42,24 V84"/><path d="M54,42 V66"/>
+        <path d="M66,18 V90"/><path d="M78,36 V72"/><path d="M90,47 V61"/>
+      </g>
+    </svg>
+    <div class="brand">Legendary EVP Recorder<small>Privacy Policy &middot; Appjungle.net LLC</small></div>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Legendary EVP Recorder Privacy Policy</h1>
+  <div class="meta">
+    <span>Effective December 30, 2026</span>
+    <span>Developer: Appjungle.net LLC</span>
+    <span>App: Legendary EVP Recorder for Android</span>
+  </div>
+  <p class="lede">
+    This is the privacy policy of <strong>Appjungle.net LLC</strong> ("we", "us") for its Android
+    app <strong>Legendary EVP Recorder</strong>, which records sound, plays it back and helps you
+    review it. It explains what information the app handles, where it goes, the third-party services involved,
+    and the choices you have. In short: the app has no accounts and never asks for your name or
+    email. Your recordings, notes and transcripts are kept on your device, and we never receive
+    them unless you send them to us. The app uses Google's advertising in the free version,
+    Google Play's payment service if you buy a Pro pass, and Meta's app events to measure
+    installs and app use.
+  </p>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#who">Who we are</a></li>
+      <li><a href="#glance">At a glance</a></li>
+      <li><a href="#information">Information the app handles</a></li>
+      <li><a href="#use">How information is used</a></li>
+      <li><a href="#transcription">Transcription on your device</a></li>
+      <li><a href="#services">Services the app connects to</a></li>
+      <li><a href="#ads">Advertising (Google AdMob)</a></li>
+      <li><a href="#meta">Meta app events</a></li>
+      <li><a href="#purchases">Pro pass purchases</a></li>
+      <li><a href="#sharing">When you share or contact us</a></li>
+      <li><a href="#permissions">Device permissions</a></li>
+      <li><a href="#storage">Storage, backup and retention</a></li>
+      <li><a href="#choices">Your choices and controls</a></li>
+      <li><a href="#others">Recording other people</a></li>
+      <li><a href="#limits">Limits of this policy</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section id="who">
+      <h2>Who we are</h2>
+      <p>This policy applies to the app below, as listed on Google Play.</p>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><td>App</td><td>Legendary EVP Recorder</td></tr>
+            <tr><td>Google Play package name</td><td><code>com.appjunglenet.legendaryevprecorder</code></td></tr>
+            <tr><td>Developer and legal entity</td><td>Appjungle.net LLC</td></tr>
+            <tr><td>Google Play listing</td><td><a href="https://play.google.com/store/apps/details?id=com.appjunglenet.legendaryevprecorder">Legendary EVP Recorder on Google Play</a></td></tr>
+            <tr><td>Privacy contact</td><td><a href="mailto:support@app-jungle.net">support@app-jungle.net</a></td></tr>
+            <tr><td>Website</td><td><a href="https://app-jungle.net">app-jungle.net</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Appjungle.net LLC is responsible for the information handled as described in this policy.</p>
+    </section>
+
+    <section id="glance">
+      <h2>At a glance</h2>
+      <div class="glance">
+        <div class="card"><h3><span class="dot"></span>No accounts</h3><p>There is no sign-up or sign-in. The app never asks for your name, email, contacts, photos or location.</p></div>
+        <div class="card"><h3><span class="dot"></span>Recordings stay with you</h3><p>Recordings are saved on your device. The app does not upload them. They leave it only if you share them, or if another app or service you use copies them.</p></div>
+        <div class="card"><h3><span class="dot"></span>You start every recording</h3><p>The microphone is used to record only after you press RECORD.</p></div>
+        <div class="card"><h3><span class="dot"></span>Transcribed on the device</h3><p>Speech is turned into text by a model that runs on your phone. Audio and transcripts are not sent to a transcription service.</p></div>
+        <div class="card"><h3><span class="dot amber"></span>Ads by Google</h3><p>The free version shows banner ads and optional rewarded ads from Google AdMob, which collects device and usage data. With an active Pro pass the app loads no ads.</p></div>
+        <div class="card"><h3><span class="dot amber"></span>App events to Meta</h3><p>The Meta SDK reports the install and app starts to Meta, with device information, in both the free and Pro versions. Your recordings are never included.</p></div>
+        <div class="card"><h3><span class="dot"></span>Payments by Google Play</h3><p>A Pro pass is bought through Google Play. The app never sees your card or bank details.</p></div>
+      </div>
+    </section>
+
+    <section id="information">
+      <h2>Information the app handles</h2>
+
+      <h3>Recordings and what you add to them</h3>
+      <ul>
+        <li><strong>Audio.</strong> The sound picked up by the microphone while you record, with the date, length and quality of the recording.</li>
+        <li><strong>Sensor readings.</strong> While you record, and if your device has these sensors, the strength of the magnetic field and the air pressure, about twice a second. The app does not use them to work out your location.</li>
+        <li><strong>What you add.</strong> Names, folders, stars, notes, and bookmarks with their notes.</li>
+        <li><strong>Transcripts.</strong> Text made from a recording when you ask for it (see <a href="#transcription">Transcription</a>).</li>
+      </ul>
+      <p>
+        All of this is stored on your device. The sensor readings, notes, bookmarks and transcript
+        of a recording are kept in a data file (<code>.json</code>) in your Download folder
+        (see <a href="#storage">Storage</a>).
+      </p>
+
+      <h3>App settings and records</h3>
+      <ul>
+        <li><strong>Settings.</strong> Such as recording quality, noise suppression, display options and the transcription model you chose.</li>
+        <li><strong>Pro pass.</strong> The order ID, the pass bought and the time of purchase, as reported by Google Play, so the app knows when your pass ends.</li>
+        <li><strong>Ad rewards.</strong> Which Pro features you have unlocked by watching ads, and for which recording or for how long.</li>
+        <li><strong>Ad choices.</strong> Your consent choices, where they are asked for.</li>
+        <li><strong>Where the app came from.</strong> When it starts, the app checks on the device that it was installed from Google Play. The app does not send us the result.
+      </ul>
+      <p>These are kept in the app's private storage on your device.</p>
+
+      <h3>Information collected by services in the app</h3>
+      <p>
+        Google's and Meta's software in the app collects device and usage information directly, as
+        described in <a href="#ads">Advertising</a> and <a href="#meta">Meta app events</a>.
+      </p>
+
+      <h3>What the app does not collect</h3>
+      <p>
+        The app does not ask for or read your name, email address, phone number, contacts, photos,
+        camera, calendar or your device's precise location. We run no server that receives your
+        recordings, notes, transcripts or sensor readings.
+      </p>
+    </section>
+
+    <section id="use">
+      <h2>How information is used</h2>
+      <p>Information is used:</p>
+      <ul>
+        <li>to record, save, find and play your recordings, and to draw the spectrogram, waveform and sensor graphs;</li>
+        <li>to show your names, folders, stars, notes, bookmarks and transcripts;</li>
+        <li>to transcribe a recording on your device when you ask;</li>
+        <li>to remember your settings, your Pro pass and the features you unlocked by watching ads;</li>
+        <li>in the free version, to show ads, measure them and prevent ad fraud;</li>
+        <li>to measure installs and app use through Meta, so we can tell how well ads for the app perform;</li>
+        <li>to answer you when you contact us.</li>
+      </ul>
+      <p>We do not use your recordings, notes, transcripts or sensor readings for advertising, for analytics or to train speech models.</p>
+    </section>
+
+    <section id="transcription">
+      <h2>Transcription on your device</h2>
+      <p>
+        Transcription is optional. It uses a speech model that you first download, or that you pick
+        from a file already on your device. The model then runs on the device itself.
+      </p>
+      <ul>
+        <li><strong>Downloading a model.</strong> The app downloads fixed, public files from Hugging Face or GitHub over HTTPS. The request carries no recording, no account and no ID of yours. As with any download, those services see your device's IP address.</li>
+        <li><strong>Choosing your own model.</strong> The app opens Android's file or folder picker and copies only the model you choose. When you pick a folder, the app looks at the names and sizes of the files in it to find models. If you tap to open a model's web page, your browser opens it.</li>
+        <li><strong>The result.</strong> The transcript is saved on your device with the recording. You can clear it at any time.</li>
+      </ul>
+      <div class="callout">
+        <strong>Transcripts can be wrong</strong>
+        A speech model can show words that were never spoken, above all in noise or silence. Check
+        each line by listening.
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Services the app connects to</h2>
+      <p>
+        The app connects directly from your device to the services below. Each of them receives the
+        request, including your device's IP address as with any internet connection, and handles it
+        under its own terms and privacy policy. Recording, playback and transcription with a model
+        already on the device work without an internet connection.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Service</th><th>When</th><th>What it receives</th><th>Its policy</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Google AdMob (Google Mobile Ads SDK)</td>
+              <td>In the free version, when ads are allowed: to show the banner, and to load and show rewarded ads</td>
+              <td>Device and usage information for ad delivery, measurement and fraud prevention; see <a href="#ads">Advertising</a></td>
+              <td><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps</a></td>
+            </tr>
+            <tr>
+              <td>Google User Messaging Platform</td>
+              <td>In the free version, when the app starts, and when you open Ad choices</td>
+              <td>Information needed to decide whether a consent message is required where you are, and your consent choices</td>
+              <td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>Meta app events (Meta SDK)</td>
+              <td>When the app starts, in the free and Pro versions</td>
+              <td>The install, app starts and other basic app events, with device information and, if available, the advertising ID; see <a href="#meta">Meta app events</a></td>
+              <td><a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>Google Play Billing</td>
+              <td>When the app starts or returns to the screen, to check for a pass, and when you open the Pro page or buy a pass</td>
+              <td>The pass you choose and the request for your passes; Google Play returns the purchase details described in <a href="#purchases">Pro pass purchases</a></td>
+              <td><a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a></td>
+            </tr>
+            <tr>
+              <td>Hugging Face</td>
+              <td>Only when you download a transcription model</td>
+              <td>A request for a public model file</td>
+              <td><a href="https://huggingface.co/privacy">Hugging Face Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>GitHub</td>
+              <td>Only when you download a transcription model and it comes from GitHub</td>
+              <td>A request for a public model file</td>
+              <td><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></td>
+            </tr>
+            <tr>
+              <td>Android Backup (Google)</td>
+              <td>If backup is turned on for your device</td>
+              <td>A copy of the app's private data, stored in your Google account by Android; see <a href="#storage">Storage</a></td>
+              <td><a href="https://support.google.com/android/answer/2819582">Back up or restore data on your Android device</a></td>
+            </tr>
+            <tr>
+              <td>Google Play</td>
+              <td>When you install or update the app</td>
+              <td>Install and, if you allow it in Android, crash and diagnostic data</td>
+              <td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ads">
+      <h2>Advertising (Google AdMob)</h2>
+      <p>
+        The free version shows a banner ad from Google AdMob on the main screen. You can also
+        choose to watch a rewarded ad to use a Pro feature for free; a rewarded ad plays only after
+        you tap a control that offers it. While you have an active Pro pass, the app does not load
+        ads.
+      </p>
+      <p>
+        To deliver and measure ads and prevent fraud, the Google Mobile Ads SDK may collect
+        information such as your device's advertising ID, IP address, approximate location derived
+        from the IP address, device and app information, and how ads are viewed and tapped. Google
+        may use this information to personalize ads, where you allow it.
+      </p>
+      <div class="callout">
+        <strong>What ads never receive from the app</strong>
+        The app does not pass your recordings, their names, notes, transcripts or sensor readings
+        to the ad service.
+      </div>
+      <p>
+        Where required, for example in the European Economic Area, the United Kingdom and
+        Switzerland, the app uses Google's User Messaging Platform to ask for your consent before
+        requesting ads. Where this applies, you can change your answer in
+        <em>Settings &gt; Ad choices</em>. If your choice means ads can't be shown, recording and
+        playback still work, but Pro features can't be unlocked by watching ads. Google processes
+        this information under its own policies:
+      </p>
+      <div class="links">
+        <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services<span>policies.google.com</span></a>
+        <a href="https://policies.google.com/technologies/ads">How Google uses information in advertising<span>policies.google.com</span></a>
+        <a href="https://support.google.com/admob/answer/6128543">AdMob and user privacy<span>support.google.com</span></a>
+        <a href="https://myadcenter.google.com/">Manage ad personalization in My Ad Center<span>myadcenter.google.com</span></a>
+      </div>
+      <p>
+        You can reset or delete your device's advertising ID, or opt out of ad personalization, in
+        your Android settings under <em>Privacy &gt; Ads</em> (the exact path varies by device).
+      </p>
+    </section>
+
+    <section id="meta">
+      <h2>Meta app events</h2>
+      <p>
+        The app contains the Meta (Facebook) SDK so we can measure installs and app use that come
+        from our ads on Meta's services. You don't need a Facebook account, and the app has no
+        Facebook login.
+      </p>
+      <ul>
+        <li><strong>What is sent.</strong> That the app was installed and started, and other basic events the SDK records by itself, which can include purchases made in the app. With them go device and app information, such as the device model, Android version, language, time zone and app version, an ID the SDK makes for this install, information from Google Play about where the install came from and, if available, your advertising ID.</li>
+        <li><strong>What is not sent.</strong> Your recordings, their names, notes, bookmarks, transcripts and sensor readings.</li>
+        <li><strong>When.</strong> From the first time the app starts, with or without a Pro pass. The app's <em>Ad choices</em> setting covers Google's ads and does not turn off Meta app events.</li>
+        <li><strong>How to limit it.</strong> Delete your advertising ID in your Android settings under <em>Privacy &gt; Ads</em>. If you have a Facebook or Instagram account, you can also manage the activity that apps share with Meta in your <a href="https://accountscenter.facebook.com/">Meta Accounts Center</a>.</li>
+      </ul>
+      <p>Meta may use this information as described in the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</p>
+    </section>
+
+    <section id="purchases">
+      <h2>Pro pass purchases</h2>
+      <p>
+        You can buy a Pro pass for one month or one year through Google Play. A pass is one payment
+        and does not renew. Buying is optional.
+      </p>
+      <ul>
+        <li><strong>Payment.</strong> Google Play handles the payment entirely, under its own terms and privacy notice. The app never sees your payment card, bank or billing details.</li>
+        <li><strong>What the app receives.</strong> From Google Play, which pass was bought, its status, the time of purchase, the order ID and Google's purchase token.</li>
+        <li><strong>What is kept.</strong> The order ID, the pass and the time of purchase are kept on your device, so your pass also works offline.</li>
+        <li><strong>Refunds and records.</strong> As the seller, we can see orders in the Google Play Console, such as the order ID, product, price, date and country, and use them for refunds, support, accounting and tax.</li>
+      </ul>
+    </section>
+
+    <section id="sharing">
+      <h2>When you share or contact us</h2>
+      <ul>
+        <li><strong>Sharing.</strong> When you share a recording, its data file or a transcript, Android hands it to the app you choose, and that app's own policy applies. The data file contains the recording's sensor readings, notes, bookmarks and transcript, so check what is in it before you share it.</li>
+        <li><strong>Copying.</strong> When you copy a transcript or part of one, it is placed on your device's clipboard.</li>
+        <li><strong>Support.</strong> The Support item opens your email app with a message to us that contains the app version, Android version and device model. You can read and change it before you send it. We then have your email address and whatever you wrote or attached, and we use them only to help you.</li>
+      </ul>
+    </section>
+
+    <section id="permissions">
+      <h2>Device permissions</h2>
+      <p>The app asks for these:</p>
+      <ul>
+        <li><strong>Microphone.</strong> To record sound. The app can't record without it.</li>
+        <li><strong>Music and audio</strong> (called storage or files on older versions of Android). To save, list and play your recordings, including those from an earlier install.</li>
+        <li><strong>Notifications</strong> (Android 13 and later). To show the progress of transcriptions and model downloads. You can refuse it.</li>
+        <li><strong>Media management</strong> (Android 12 and later). Asked for when you first delete a recording. It lets the app delete, rename and move recordings without a system prompt each time. If you refuse, you can still record and play, and delete recordings with a file manager.</li>
+        <li><strong>Access to the EVPRecorder folder.</strong> Only if you choose to reconnect sensor data and bookmarks from an earlier install. Android's folder picker asks you, and the access is for that folder.</li>
+      </ul>
+      <p>It also uses these, which Android grants without asking:</p>
+      <ul>
+        <li><strong>Internet and network state</strong>, for ads, purchases, app events and model downloads.</li>
+        <li><strong>Advertising ID, and Android's ad topics and attribution</strong>, used by the Google and Meta SDKs.</li>
+        <li><strong>Install referrer</strong>, used by the Meta SDK to learn where an install came from.</li>
+        <li><strong>Google Play Billing</strong>, to sell the Pro pass.</li>
+        <li><strong>Foreground service, keep awake and audio settings</strong>, to record, play and transcribe.</li>
+      </ul>
+      <p>The magnetic field and air pressure sensors need no permission on Android.</p>
+    </section>
+
+    <section id="storage">
+      <h2>Storage, backup and retention</h2>
+      <ul>
+        <li><strong>Recordings</strong> are saved in your device's shared storage, in <code>Music/EVPRecorder</code>. Other apps that you allow to read audio files can open them.</li>
+        <li><strong>Data files</strong> with sensor readings, notes, bookmarks and transcripts are saved in <code>Download/EVPRecorder</code>. Apps with broad access to your files, and anyone you give the files to, can read them.</li>
+        <li><strong>Settings, Pro pass and ad reward records, downloaded models and temporary files</strong> are kept in storage that belongs to the app.</li>
+        <li>The app does not encrypt your recordings or data files itself. Anyone who can use your unlocked device can open them.</li>
+      </ul>
+      <div class="callout amber">
+        <strong>Uninstalling does not delete your recordings</strong>
+        Your recordings and their data files stay in the two folders above after you uninstall the
+        app, so you don't lose them. To remove them, delete them in the app first, or delete the
+        folders with a file manager.
+      </div>
+      <ul>
+        <li><strong>How long.</strong> Everything stays on your device until you delete it. Deleting a recording in the app also deletes its data file.</li>
+        <li><strong>Android backup.</strong> If it is turned on, Android may include the app's private data, such as settings and pass records, in your device backup in your Google account. This backup is made and stored by Android and Google, not by us. Other backup or sync apps you use may copy your Music and Download folders.</li>
+        <li><strong>Email.</strong> We keep support emails for as long as we need them to help you and to keep our records.</li>
+      </ul>
+      <p>No method of storage or transmission is completely secure.</p>
+    </section>
+
+    <section id="choices">
+      <h2>Your choices and controls</h2>
+      <ul>
+        <li><strong>Recordings.</strong> Delete a recording, a note, a bookmark or a transcript in the app at any time.</li>
+        <li><strong>Permissions.</strong> Change them in Android Settings &gt; Apps &gt; Legendary EVP Recorder &gt; Permissions.</li>
+        <li><strong>Ad consent.</strong> Where it applies, change it in <em>Settings &gt; Ad choices</em> in the app.</li>
+        <li><strong>Ad personalization and advertising ID.</strong> Manage them in your Android settings, as described in <a href="#ads">Advertising</a>. This also limits what Meta receives.</li>
+        <li><strong>Rewarded ads.</strong> These are always optional.</li>
+        <li><strong>Transcription models.</strong> Delete downloaded models in the app's Settings.</li>
+        <li><strong>Backup.</strong> Turn Android backup on or off in your device settings.</li>
+        <li><strong>Delete everything.</strong> Delete your recordings in the app, then clear the app's storage in Android settings or uninstall it.</li>
+      </ul>
+    </section>
+
+    <section id="others">
+      <h2>Recording other people</h2>
+      <p>
+        A recording can contain the voices of people near you. In many places you need their
+        permission to record them or to share the recording. You are responsible for following the
+        laws where you record and for what you share.
+      </p>
+    </section>
+
+    <section id="limits">
+      <h2>Limits of this policy</h2>
+      <p>
+        This policy describes how Legendary EVP Recorder itself handles information. Some parts are
+        provided by others:
+      </p>
+      <ul>
+        <li><strong>Google and Meta software.</strong> The Google Mobile Ads SDK, the User Messaging Platform and the Meta SDK run inside the app. We describe what they do based on how the app is built and on published documentation, but we do not control and cannot fully verify how Google and Meta collect, use, retain or share information. This may change with updates, and their own privacy policies apply.</li>
+        <li><strong>Advertisers.</strong> If you tap an ad, you leave the app, and the advertiser's site or app handles your information under its own policy.</li>
+        <li><strong>Android and Google Play.</strong> Your device's operating system and Google Play may collect information, such as crash reports and diagnostics if you allow them. Google may make crash reports available to us; these describe app errors and do not tell us who you are.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>Children</h2>
+      <p>
+        Legendary EVP Recorder is not directed at children under 13, and we do not knowingly
+        collect personal information from children. If you believe a child has sent us personal
+        information, contact us and we will delete it.
+      </p>
+    </section>
+
+    <section id="rights">
+      <h2>Your rights</h2>
+      <p>
+        Depending on where you live, you may have rights to access, correct, delete or restrict the
+        use of your personal information, or to object to certain processing. Because your
+        recordings and the app's data are on your device and we hold no account for you, you can
+        exercise most of these rights yourself, by deleting recordings, clearing the app's storage
+        or uninstalling it. For information held by Google or Meta, use
+        <a href="https://myaccount.google.com/">your Google Account</a> or the
+        <a href="https://accountscenter.facebook.com/">Meta Accounts Center</a>. For support emails
+        and anything else, contact us using the details below.
+      </p>
+      <p>
+        We do not sell your personal information for money. Some laws, such as California's, also
+        count giving device identifiers to advertising companies as "selling" or "sharing". To
+        limit this, use <em>Ad choices</em> where it is shown, and delete your advertising ID in
+        your Android settings.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>
+        We may update this policy as the app changes. When we do, we will update the effective date
+        at the top of this page and, for significant changes, give notice in the app or on its
+        Google Play listing.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact us</h2>
+      <p>
+        Questions or requests about this policy or your information:<br>
+        <strong>Appjungle.net LLC</strong>, developer of Legendary EVP Recorder<br>
+        <a href="mailto:support@app-jungle.net">support@app-jungle.net</a> &middot; <a href="https://app-jungle.net">app-jungle.net</a>
+      </p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="inner">
+    <span>&copy; 2026 Appjungle.net LLC &middot; Legendary EVP Recorder Privacy Policy &middot; Effective December 30, 2026</span>
+    <span><a href="https://app-jungle.net">app-jungle.net</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
