@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turretrix Privacy Policy | Appjungle.net LLC</title>
+<meta name="description" content="Privacy policy of Appjungle.net LLC for Turretrix (com.appjunglenet.turretrix). How the Android game handles your information: game progress stored on your device, advertising by Google AdMob, and analytics by Google Firebase and Meta.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f6f8fb;
+    --surface-2: #eef2f7;
+    --text: #1f2328;
+    --muted: #5b6470;
+    --line: #dde3ea;
+    --accent: #2c5fa8;
+    --accent-soft: #e6f1fc;
+    --amber: #a35a00;
+    --amber-soft: #fff4e5;
+    --link: #0b57d0;
+    --radius: 14px;
+    --max: 1120px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101418;
+      --surface: #171c21;
+      --surface-2: #1d242b;
+      --text: #e6e9ec;
+      --muted: #a2abb5;
+      --line: #2b333c;
+      --accent: #9adcfa;
+      --accent-soft: #15263a;
+      --amber: #ffbd79;
+      --amber-soft: #2e2416;
+      --link: #8ab4f8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  code { font: 0.92em ui-monospace, SFMono-Regular, Consolas, monospace; background: var(--surface-2); padding: 1px 5px; border-radius: 5px; }
+
+  /* Header */
+  .masthead { border-bottom: 1px solid var(--line); background: var(--surface); }
+  .masthead .inner { max-width: var(--max); margin: 0 auto; padding: 18px 20px; display: flex; align-items: center; gap: 14px; }
+  .logo { width: 40px; height: 40px; flex: none; }
+  .brand { font-weight: 650; font-size: 18px; letter-spacing: -0.01em; }
+  .brand small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
+
+  .hero { max-width: var(--max); margin: 0 auto; padding: 44px 20px 12px; }
+  .hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.02em; font-weight: 650; }
+  .meta { color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .lede { font-size: 18px; max-width: 760px; margin: 18px 0 0; }
+
+  /* Layout */
+  .layout { max-width: var(--max); margin: 0 auto; padding: 8px 20px 64px; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px; }
+  nav.toc { position: sticky; top: 20px; align-self: start; font-size: 14px; padding-top: 28px; }
+  nav.toc h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+  nav.toc a { display: block; padding: 5px 0 5px 14px; margin-left: -2px; border-left: 2px solid transparent; color: var(--muted); text-decoration: none; }
+  nav.toc a:hover { color: var(--text); border-left-color: var(--accent); }
+  main { min-width: 0; }
+
+  section { padding-top: 28px; scroll-margin-top: 12px; }
+  section + section { border-top: 1px solid var(--line); margin-top: 28px; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 0 0 12px; letter-spacing: -0.01em; font-weight: 640; }
+  h3 { font-size: 17px; margin: 24px 0 6px; font-weight: 640; }
+  p, li { max-width: 760px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+
+  /* At a glance */
+  .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 14px; margin-top: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 15px; display: flex; gap: 8px; align-items: baseline; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); flex: none; position: relative; top: -1px; }
+  .dot.amber { background: var(--amber); }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; margin: 14px 0; border: 1px solid var(--line); border-radius: var(--radius); }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 620px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--line); }
+  th { background: var(--surface); font-weight: 600; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  tr:last-child td { border-bottom: none; }
+  td:first-child { font-weight: 560; }
+
+  .callout { border-radius: var(--radius); padding: 14px 18px; margin: 16px 0; max-width: 760px; border: 1px solid var(--line); background: var(--accent-soft); }
+  .callout.amber { background: var(--amber-soft); }
+  .callout strong { display: block; margin-bottom: 2px; }
+
+  .links { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 14px 0; }
+  .links a { display: block; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--surface); }
+  .links a span { display: block; color: var(--muted); font-size: 13px; }
+
+  footer { border-top: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 14px; }
+  footer .inner { max-width: var(--max); margin: 0 auto; padding: 22px 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+
+  @media (max-width: 880px) {
+    .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    nav.toc { position: static; padding-top: 18px; }
+    nav.toc ol { columns: 2; column-gap: 18px; }
+  }
+  @media (max-width: 520px) {
+    nav.toc ol { columns: 1; }
+    .hero { padding-top: 30px; }
+  }
+  @media print {
+    nav.toc, .masthead { display: none; }
+    .layout { display: block; }
+    a { color: inherit; }
+    section { break-inside: avoid-page; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="inner">
+    <svg class="logo" viewBox="0 0 108 108" aria-hidden="true">
+      <defs>
+        <linearGradient id="space" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1A237E"/>
+          <stop offset="0.5" stop-color="#4A148C"/>
+          <stop offset="1" stop-color="#1A237E"/>
+        </linearGradient>
+      </defs>
+      <rect width="108" height="108" rx="26" fill="url(#space)"/>
+      <circle cx="20" cy="24" r="1.6" fill="#FFFFFF"/>
+      <circle cx="87" cy="27" r="2" fill="#FFFFFF"/>
+      <circle cx="24" cy="82" r="1.6" fill="#FFFFFF"/>
+      <circle cx="84" cy="86" r="1.8" fill="#FFFFFF"/>
+      <path d="M40,60 L38,75 L39,90 L41,90 L42,75 L42,60 Z M68,60 L70,75 L69,90 L67,90 L66,75 L66,60 Z" fill="#FF8C00"/>
+      <path d="M44,60 L43,75 L44,88 L46,88 L47,75 L47,60 Z M64,60 L65,75 L64,88 L62,88 L61,75 L61,60 Z" fill="#FFD700"/>
+      <path d="M51,60 L50,75 L51,85 L53,85 L54,75 L55,85 L57,85 L58,75 L57,60 Z" fill="#FFFF64"/>
+      <path d="M42,50 L32,57 L42,64 Z M66,50 L76,57 L66,64 Z" fill="#1E90FF"/>
+      <rect x="42" y="35" width="24" height="25" fill="#DC143C"/>
+      <path d="M54,20 L42,35 L66,35 Z" fill="#B40A28"/>
+      <rect x="44" y="42" width="20" height="4" fill="#FFFFFF"/>
+      <circle cx="54" cy="52" r="3" fill="#000080"/>
+    </svg>
+    <div class="brand">Turretrix<small>Privacy Policy &middot; Appjungle.net LLC</small></div>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Turretrix Privacy Policy</h1>
+  <div class="meta">
+    <span>Effective December 30, 2026</span>
+    <span>App: Turretrix for Android (<code>com.appjunglenet.turretrix</code>)</span>
+    <span>Developer: Appjungle.net LLC</span>
+  </div>
+  <p class="lede">
+    Turretrix is an arcade game in which you defend a city from attack. It is developed and
+    published on Google Play by Appjungle.net LLC ("we", "us"). This policy explains what
+    information the game handles, where that information goes, the third-party services involved,
+    and the choices you have. In short: the game has no accounts and never asks for your name or
+    email. Your progress is stored on your device. The game shows ads from Google AdMob, and it
+    sends information about how it is played to Google Firebase Analytics and app events to Meta.
+  </p>
+</div>
+
+<div class="layout">
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#glance">At a glance</a></li>
+      <li><a href="#who">App and developer</a></li>
+      <li><a href="#information">Information the app handles</a></li>
+      <li><a href="#use">How information is used</a></li>
+      <li><a href="#services">Services the app connects to</a></li>
+      <li><a href="#ads">Advertising (Google AdMob)</a></li>
+      <li><a href="#analytics">Analytics (Firebase and Meta)</a></li>
+      <li><a href="#permissions">Device permissions</a></li>
+      <li><a href="#storage">Storage, backup and retention</a></li>
+      <li><a href="#choices">Your choices and controls</a></li>
+      <li><a href="#limits">Limits of this policy</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <section id="glance">
+      <h2>At a glance</h2>
+      <div class="glance">
+        <div class="card"><h3><span class="dot"></span>No accounts</h3><p>There is no sign-up or sign-in. The game never asks for your name, email, contacts, photos or precise location.</p></div>
+        <div class="card"><h3><span class="dot"></span>Progress on your device</h3><p>Your scores, levels, points, upgrades and settings are saved on your device, not on a server of ours.</p></div>
+        <div class="card"><h3><span class="dot"></span>Nothing to buy</h3><p>The game sells nothing and never asks for payment details.</p></div>
+        <div class="card"><h3><span class="dot amber"></span>Ads by Google</h3><p>The game shows banner ads and rewarded ads from Google AdMob, which collects device and usage data under Google's own policies.</p></div>
+        <div class="card"><h3><span class="dot amber"></span>Analytics by Google and Meta</h3><p>Gameplay events, such as a level finished, go to Google Firebase Analytics with a random ID. App events, such as the game being opened, go to Meta.</p></div>
+      </div>
+    </section>
+
+    <section id="who">
+      <h2>App and developer</h2>
+      <p>This privacy policy applies to the following app and is issued by its developer, who is responsible for it:</p>
+      <ul>
+        <li><strong>App name:</strong> Turretrix</li>
+        <li><strong>Google Play package name:</strong> <code>com.appjunglenet.turretrix</code></li>
+        <li><strong>Developer and legal entity:</strong> Appjungle.net LLC</li>
+        <li><strong>Website:</strong> <a href="https://app-jungle.net">app-jungle.net</a></li>
+        <li><strong>Privacy contact:</strong> <a href="mailto:support@app-jungle.net">support@app-jungle.net</a></li>
+      </ul>
+    </section>
+
+    <section id="information">
+      <h2>Information the app handles</h2>
+
+      <h3>Game progress, stored on your device</h3>
+      <ul>
+        <li><strong>Scores and levels.</strong> Your best scores, your total points, the highest level you have finished in each chapter, and the chapter you played last.</li>
+        <li><strong>Upgrades.</strong> The upgrades you own, those waiting to be chosen, and how many rewarded ads you have watched toward the next one.</li>
+        <li><strong>Difficulty.</strong> A small adjustment for each chapter, based on how your recent games went, that makes the game easier or harder.</li>
+        <li><strong>Settings.</strong> Music and sound volume, whether to continue from your highest level, and any visual theme saved by the game.</li>
+      </ul>
+
+      <h3>Analytics information, sent to Google Firebase</h3>
+      <ul>
+        <li><strong>Random player ID.</strong> A random code the game creates on your device the first time you finish a level. It lets us tell that events come from the same install of the game. It is not made from your name, your Google account or your device's identifiers.</li>
+        <li><strong>Gameplay events.</strong> Levels started, finished and failed (with the chapter, the level, the difficulty adjustment, the number of upgrades owned, what ended the level and how long it lasted), upgrades chosen, and rewarded ads offered, tapped and watched to the end.</li>
+        <li><strong>Progress.</strong> The highest level you have finished in each chapter.</li>
+        <li><strong>Device and usage information.</strong> Information the Firebase SDK collects by itself; see <a href="#analytics">Analytics</a>.</li>
+      </ul>
+
+      <h3>App events, sent to Meta</h3>
+      <ul>
+        <li>That the game was installed or opened, with device information and, where available, the advertising ID; see <a href="#analytics">Analytics</a>.</li>
+      </ul>
+
+      <h3>Device identifier, used only on your device</h3>
+      <ul>
+        <li>When it starts, the game reads the Android ID, an identifier Android provides to the app, as part of a license check. The game writes it to your device's system log. It does not save it in your game data or send it to us or to anyone else.</li>
+      </ul>
+
+      <h3>What the game does not collect</h3>
+      <p>
+        The game does not ask for or read your name, email address, phone number, contacts, photos,
+        files, camera, microphone, precise location, Google account details or payment details.
+      </p>
+    </section>
+
+    <section id="use">
+      <h2>How information is used</h2>
+      <ul>
+        <li>to save your progress, upgrades and settings, and to adjust the difficulty;</li>
+        <li>to show ads, and to give you the reward for a rewarded ad you watched;</li>
+        <li>to understand how the game is played, for example which levels are too hard and where players stop, so we can improve it;</li>
+        <li>to measure installs and use of the game, including the results of our own advertising for it.</li>
+      </ul>
+      <p>The game itself has no crash-reporting tool.</p>
+    </section>
+
+    <section id="services">
+      <h2>Services the app connects to</h2>
+      <p>
+        The game connects directly from your device to the services below. Each of them receives
+        the request, including your device's IP address as with any internet connection, and
+        handles it under its own terms and privacy policy. The levels can be played without an
+        internet connection, but ads, and the rewards and upgrades that need one, cannot be loaded.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Service</th><th>When</th><th>What it receives</th><th>Its policy</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Google AdMob (Google Mobile Ads SDK)</td>
+              <td>While ads are allowed: when the game loads or shows a banner or rewarded ad</td>
+              <td>Device and usage information for ad delivery, measurement and fraud prevention; see <a href="#ads">Advertising</a></td>
+              <td><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps</a></td>
+            </tr>
+            <tr>
+              <td>Google User Messaging Platform</td>
+              <td>When the game starts, and when you open Privacy options</td>
+              <td>Information needed to decide whether a consent message is required where you are, and your consent choices</td>
+              <td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>Google Firebase Analytics</td>
+              <td>When you use the game</td>
+              <td>The random player ID, gameplay events and progress, with device and usage information; see <a href="#analytics">Analytics</a></td>
+              <td><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></td>
+            </tr>
+            <tr>
+              <td>Meta app events (Facebook SDK)</td>
+              <td>When you install, open and use the game</td>
+              <td>App events with device information and, where available, the advertising ID; see <a href="#analytics">Analytics</a></td>
+              <td><a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></td>
+            </tr>
+            <tr>
+              <td>Android Backup (Google)</td>
+              <td>If backup is turned on for your device</td>
+              <td>A copy of the game's saved data, stored in your Google account by Android; see <a href="#storage">Storage</a></td>
+              <td><a href="https://support.google.com/android/answer/2819582">Back up or restore data on your Android device</a></td>
+            </tr>
+            <tr>
+              <td>Google Play</td>
+              <td>When you install or update the game</td>
+              <td>Install information and, if you allow it in Android, crash and diagnostic data</td>
+              <td><a href="https://policies.google.com/privacy">Google Privacy Policy</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="ads">
+      <h2>Advertising (Google AdMob)</h2>
+      <p>
+        Turretrix is free to play and shows a banner ad from Google AdMob at the bottom of the
+        screen. It also offers rewarded video ads: to continue after losing, to earn extra points,
+        to see different upgrades, and to take an upgrade you have earned. A rewarded ad only plays
+        after you tap its button. You can play every level without watching one, but taking an
+        upgrade requires a rewarded ad.
+      </p>
+      <p>
+        To deliver and measure ads and prevent fraud, the Google Mobile Ads SDK may collect
+        information such as your device's advertising ID, IP address, approximate location derived
+        from the IP address, device and app information, and how ads are viewed and tapped. On some
+        Android versions it may also use Android's own advertising features, such as ad topics and
+        ad measurement. Google may use this information to personalize ads, where you allow it.
+      </p>
+      <div class="callout">
+        <strong>What the game does not add to ad requests</strong>
+        The game does not put your scores, progress or random player ID in its ad requests.
+      </div>
+      <p>
+        Where required, for example in the European Economic Area, the United Kingdom and
+        Switzerland, the game uses Google's User Messaging Platform to ask for your choice, and
+        loads no ads until you have answered. If you refuse consent, Google may still show ads that
+        are not personalized, or no ads at all. Where this applies, you can change your choice at
+        any time with <em>Privacy options</em> on the main menu or in <em>Settings</em>.
+      </p>
+      <div class="links">
+        <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services<span>policies.google.com</span></a>
+        <a href="https://policies.google.com/technologies/ads">How Google uses information in advertising<span>policies.google.com</span></a>
+        <a href="https://support.google.com/admob/answer/6128543">AdMob and user privacy<span>support.google.com</span></a>
+        <a href="https://myadcenter.google.com/">Manage ad personalization in My Ad Center<span>myadcenter.google.com</span></a>
+      </div>
+      <p>
+        You can reset or delete your device's advertising ID, or opt out of ad personalization, in
+        your Android settings under <em>Privacy &gt; Ads</em> (the exact path varies by device).
+      </p>
+    </section>
+
+    <section id="analytics">
+      <h2>Analytics (Firebase and Meta)</h2>
+      <h3>Google Firebase Analytics</h3>
+      <p>
+        The game sends the random player ID, gameplay events and progress listed under
+        <a href="#information">Information the app handles</a> to Google Firebase Analytics. The
+        Firebase SDK also collects some information by itself, such as an ID for this install of
+        the game, the advertising ID where available, first opens and sessions, the device model,
+        Android version, language, game version, and approximate location derived from the IP address.
+      </p>
+      <h3>Meta app events</h3>
+      <p>
+        The game includes Meta's Facebook SDK to measure installs and use of the game, including
+        installs that come from our ads on Meta's services. It sends Meta an event when the game
+        starts. The SDK also records basic events by itself, such as installs and app sessions,
+        with device information and, where available, the advertising ID. Meta may link this
+        information to a Facebook or Instagram account under its own policy. The game does not use
+        Facebook Login, does not receive your Facebook profile, and does not post anything.
+      </p>
+      <div class="callout amber">
+        <strong>Analytics are separate from the ad choice</strong>
+        The game has no switch of its own for turning off Firebase Analytics or Meta app events,
+        and refusing consent in <em>Privacy options</em> does not stop the game from sending them.
+        See <a href="#choices">Your choices and controls</a> for what you can do.
+      </div>
+      <div class="links">
+        <a href="https://support.google.com/analytics/answer/6004245">Safeguarding your data in Google Analytics<span>support.google.com</span></a>
+        <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy<span>facebook.com</span></a>
+      </div>
+    </section>
+
+    <section id="permissions">
+      <h2>Device permissions</h2>
+      <p>The game never shows a permission prompt. It uses only standard permissions that are granted when it is installed:</p>
+      <ul>
+        <li><strong>Internet and network state</strong>, to load ads and send analytics.</li>
+        <li><strong>Advertising ID and Android advertising features</strong> (ad topics and ad measurement), used by the Google and Meta SDKs as described in <a href="#ads">Advertising</a> and <a href="#analytics">Analytics</a>.</li>
+        <li><strong>Install referrer</strong>, which lets the SDKs learn from Google Play which link or ad led to the install.</li>
+        <li><strong>Keep awake and foreground service</strong>, included by the SDKs for their background work.</li>
+        <li><strong>Google Play Billing</strong>, included in the app but not used: the game sells nothing.</li>
+      </ul>
+    </section>
+
+    <section id="storage">
+      <h2>Storage, backup and retention</h2>
+      <ul>
+        <li>Your progress, settings and random player ID are stored in the game's private storage on your device, which other apps normally cannot read. They stay there until you clear the game's storage or uninstall it.</li>
+        <li>If Android backup is turned on, Android may include this data, including the random player ID, in your device backup in your Google account, and restore it when you reinstall the game or set up a new device. Android and Google make and store this backup, not us.</li>
+        <li>Analytics information is kept by Google and Meta. Clearing the game's storage or uninstalling the game does not delete what was already sent. Google keeps it according to the retention settings of Firebase Analytics, and Meta according to its own policy. Combined statistics that do not identify a player may be kept longer.</li>
+        <li>We run no server of our own for the game.</li>
+      </ul>
+      <p>No method of storage or transmission is completely secure.</p>
+    </section>
+
+    <section id="choices">
+      <h2>Your choices and controls</h2>
+      <ul>
+        <li><strong>Ad consent.</strong> Where it applies, change your choice with <em>Privacy options</em> on the main menu or in <em>Settings</em>.</li>
+        <li><strong>Advertising ID.</strong> Delete or reset it in your Android settings under <em>Privacy &gt; Ads</em>. Once it is deleted, apps, including the Google and Meta SDKs in this game, can no longer read it.</li>
+        <li><strong>Rewarded ads.</strong> They play only when you tap their button. You can choose <em>Later</em> instead of taking an upgrade; it stays saved.</li>
+        <li><strong>Meta.</strong> If you have a Facebook or Instagram account, you can manage activity that apps share with Meta in your account's settings.</li>
+        <li><strong>Backup.</strong> Turn Android backup on or off in your device settings.</li>
+        <li><strong>Delete the data on your device.</strong> Clear the game's storage in Android Settings &gt; Apps &gt; Turretrix &gt; Storage, or uninstall the game. This also deletes the random player ID, unless Android restores it from a backup.</li>
+        <li><strong>Stop all analytics.</strong> Uninstall the game.</li>
+      </ul>
+    </section>
+
+    <section id="limits">
+      <h2>Limits of this policy</h2>
+      <p>
+        This policy describes how the Turretrix game itself handles information. Some parts of the
+        experience are provided by others, and we want to be clear about where our knowledge and
+        control stop:
+      </p>
+      <ul>
+        <li><strong>Google and Meta services.</strong> We describe what the game sends them, based on how the game is built and on their published documentation, but we do not control and cannot fully verify how they collect, use, retain or share information. Their own privacy policies apply.</li>
+        <li><strong>SDKs.</strong> The Google and Meta SDKs run inside the game. The information they collect by themselves is determined by those companies and may change with SDK updates.</li>
+        <li><strong>Advertisers.</strong> If you tap an ad, you leave the game, and the advertiser's site or app handles your information under its own policy.</li>
+        <li><strong>Android and Google Play.</strong> Your device's operating system, Google Play services and Google Play may collect information, such as crash reports and diagnostics if you allow them, under their own terms. Google may make crash reports available to us; these describe app errors and do not identify you to us.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>Children</h2>
+      <p>
+        Turretrix is not directed at children under 13, and we do not knowingly collect personal
+        information from them. If you believe a child has provided personal information through the
+        game, please <a href="#contact">contact us</a>.
+      </p>
+    </section>
+
+    <section id="rights">
+      <h2>Your rights</h2>
+      <p>
+        Depending on where you live, you may have rights to access, correct, delete or restrict the
+        use of your personal information, or to object to certain processing. You can delete the data
+        on your device yourself, as described in <a href="#choices">Your choices and controls</a>.
+      </p>
+      <p>
+        For analytics information, contact us using the details below. Because the game has no
+        accounts and the player ID is random, we may be unable to tell which records are yours. For
+        information held by Google or Meta, you can also use
+        <a href="https://myaccount.google.com/">your Google Account</a> and Meta's privacy tools.
+      </p>
+      <p>
+        We do not sell your information for money. Some laws, such as those of certain US states,
+        may treat the use of advertising identifiers by ad and measurement companies as "selling" or
+        "sharing" personal information. You can limit this by deleting your advertising ID, as
+        described above.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>
+        We may update this policy as the game changes. When we do, we will update the effective
+        date at the top of this page and, for significant changes, give notice in the game or on
+        its Google Play listing.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact us</h2>
+      <p>
+        Questions or requests about this policy or your information:<br>
+        <strong>Appjungle.net LLC</strong> &middot; <a href="mailto:support@app-jungle.net">support@app-jungle.net</a> &middot; <a href="https://app-jungle.net">app-jungle.net</a>
+      </p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="inner">
+    <span>&copy; 2026 Appjungle.net LLC &middot; Turretrix Privacy Policy &middot; Effective December 30, 2026</span>
+    <span><a href="https://app-jungle.net">app-jungle.net</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
